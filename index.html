@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Realistic Fireworks Canvas -->
+  <canvas id="fireworksCanvas"></canvas>
+
+  <!-- Subtle Ambient Glow -->
+  <div class="ambient-glow"></div>
+
+  <!-- Top Controls -->
+  <header class="top-bar">
+    <div class="brand-tag">FOR SOMEONE SPECIAL</div>
+    <button id="musicToggle" class="music-btn" aria-label="Toggle Music">
+      <span class="music-bars" id="musicBars">
+        <span></span><span></span><span></span>
+      </span>
+      <span id="musicLabel">Music Off</span>
+    </button>
+  </header>
+
+  <!-- Main Container -->
+  <main class="container">
+    <!-- Stage 1: Minimal Aesthetic Landing -->
+    <section id="welcomeScreen" class="card active">
+      <p class="eyebrow">A LITTLE SURPRISE FOR YOU</p>
+      <h1 class="serif-title">Happy Birthday, <span class="gold-text">Jaan</span> ✨</h1>
+      <p class="subtitle">
+        Aaj ka din sirf tumhara hai. Aage badhne se pehle, chalo dekhte hain ki tum mujhe aur humari chhoti-chhoti baaton ko kitna jaanti ho.
+      </p>
+      <div class="divider"></div>
+      <p class="hint-text">Volume thoda badha lo, aur shuru karo...</p>
+      <button id="startBtn" class="primary-btn">
+        Start Surprise
+        <span class="arrow">→</span>
+      </button>
+    </section>
+
+    <!-- Stage 2: Hinglish Quiz (12 Questions) -->
+    <section id="quizScreen" class="card hidden">
+      <div class="quiz-header">
+        <span id="questionCounter" class="counter">01 / 12</span>
+        <div class="progress-track">
+          <div id="progressBar" class="progress-fill"></div>
+        </div>
+      </div>
+
+      <h2 id="questionText" class="question-title">Question loading...</h2>
+
+      <div id="optionsContainer" class="options-grid">
+        <!-- Options injected via JS -->
+      </div>
+
+      <p id="reactionText" class="reaction-note"></p>
+    </section>
+
+    <!-- Stage 3: Grand Finale + Pyara Hinglish Message -->
+    <section id="finaleScreen" class="card hidden">
+      <p class="eyebrow">QUIZ COMPLETE • <span id="scoreBadge">12/12</span></p>
+      <h1 class="serif-title">Happy Birthday Once Again! 🥂</h1>
+
+      <div class="letter-box">
+        <p class="letter-greeting">Meri Pyaari,</p>
+        <p>
+          Sabse pehle toh Janamdin ki bahut-bahut mubarakbaad. Tumhari smile meri life ka sabse khoobsurat hissa hai, aur jab tum khush hoti ho toh sab kuch apne aap perfect lagne lagta hai.
+        </p>
+        <p>
+          Tum jis tarah har chhoti cheez ka khayal rakhti ho, sabko sambhalti ho, aur bina kisi shikayat ke muskurati rehti ho—woh sach mein bahut special hai. Tum mere liye sirf ek insaan nahi, mera sukoon ho.
+        </p>
+        <p>
+          Dua hai ki tumhari zindagi mein hamesha aisi hi roshni, khushiyan aur kamyabi bani rahe. Tumhara har sapna poora ho, aur har birthday par main tumhe aise hi special feel karata rahoon.
+        </p>
+        <p class="letter-sign">
+          Always yours,<br>
+          <span class="gold-text">Tumhara Apna ❤️</span>
+        </p>
+      </div>
+
+      <div class="finale-actions">
+        <button id="celebrateMoreBtn" class="primary-btn">
+          Launch More Fireworks 🎆
+        </button>
+        <button id="replayBtn" class="secondary-btn">
+          Play Again
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
